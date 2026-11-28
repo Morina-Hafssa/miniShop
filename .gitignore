@@ -1,0 +1,21 @@
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+error_log
+
+# Debug temporaire
+test*.php
+debug*.php
+
+# Documents générés
+*.pdf
+*.zip
